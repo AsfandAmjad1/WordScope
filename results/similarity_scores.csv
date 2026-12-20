@@ -1,0 +1,31 @@
+sentence_1,sentence_2,category,lexical_similarity,semantic_similarity
+I love programming.,I enjoy programming.,similar_wording,0.4754,0.9492
+The cat is sleeping.,The cat is resting.,similar_wording,0.5338,0.6717
+She is reading a book.,She is reading a novel.,similar_wording,0.6102,0.9097
+He plays football.,He plays soccer.,similar_wording,0.5815,0.7619
+The car is very fast.,The car moves very quickly.,similar_wording,0.5057,0.9117
+Students are studying.,Students are learning.,similar_wording,0.6037,0.8577
+The food tastes delicious.,The meal tastes delicious.,similar_wording,0.6421,0.8887
+I am watching a movie.,I am watching a film.,similar_wording,0.6226,0.9438
+The baby is crying.,The infant is crying.,similar_wording,0.5338,0.9542
+They are building a house.,They are constructing a house.,similar_wording,0.6995,0.9581
+A dog is playing in the garden.,A puppy is running outside.,similar_meaning_different_wording,0.054,0.4784
+Learning from data is important.,Data helps machines discover patterns.,similar_meaning_different_wording,0.2034,0.5964
+The weather is very cold.,It is freezing outside.,similar_meaning_different_wording,0.0591,0.7142
+She purchased a new laptop.,She bought a computer recently.,similar_meaning_different_wording,0.171,0.8313
+He is very tired.,He needs some rest.,similar_meaning_different_wording,0.1943,0.6103
+The child is hungry.,The kid wants something to eat.,similar_meaning_different_wording,0.0417,0.8691
+The company reduced its expenses.,The business started spending less money.,similar_meaning_different_wording,0.0312,0.7276
+The student passed the examination.,The learner successfully cleared the test.,similar_meaning_different_wording,0.1425,0.4761
+The road is blocked.,Vehicles cannot pass through the street.,similar_meaning_different_wording,0.0424,0.546
+Artificial intelligence is changing industries.,Smart machines are transforming businesses.,similar_meaning_different_wording,0.0,0.5865
+I enjoy playing cricket.,The sky is blue.,different_meaning,0.0,0.0837
+The computer is on the desk.,Fish swim in the ocean.,different_meaning,0.0791,-0.0102
+She is cooking dinner.,The mountain is covered with snow.,different_meaning,0.0511,0.0095
+Mathematics is my favorite subject.,The bird is flying in the sky.,different_meaning,0.0442,0.0208
+He bought a new phone.,The flowers are growing in the garden.,different_meaning,0.0,0.0653
+The train arrived late.,Chocolate is made from cocoa.,different_meaning,0.0,0.1237
+My brother is a doctor.,The river flows through the valley.,different_meaning,0.0,0.0123
+We are learning Python.,The sun rises in the east.,different_meaning,0.0,0.0682
+The restaurant serves pizza.,The airplane is flying above the clouds.,different_meaning,0.076,0.0349
+Music makes me happy.,The building has ten floors.,different_meaning,0.0,-0.028

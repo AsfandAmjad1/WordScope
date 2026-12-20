@@ -1,0 +1,4 @@
+category,lexical_similarity,semantic_similarity,score_difference
+different_meaning,0.025,0.038,0.013
+similar_meaning_different_wording,0.094,0.6436,0.5496
+similar_wording,0.5808,0.8807,0.2999
