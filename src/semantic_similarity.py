@@ -77,3 +77,25 @@ if __name__ == "__main__":
         .mean()
         .round(4)
     )
+
+def calculate_pair_semantic_similarity(sentence_1, sentence_2, model):
+    """
+    Calculate semantic similarity between two user-provided sentences
+    using Sentence Transformer embeddings and cosine similarity.
+    """
+
+    if not sentence_1.strip() or not sentence_2.strip():
+        raise ValueError("Both sentences must contain text.")
+
+    embeddings = model.encode(
+        [sentence_1, sentence_2],
+        convert_to_numpy=True
+    )
+
+    score = cosine_similarity(
+        embeddings[0].reshape(1, -1),
+        embeddings[1].reshape(1, -1)
+    )[0][0]
+
+    return round(float(score), 4)
+

@@ -66,3 +66,26 @@ if __name__ == "__main__":
         .mean()
         .round(4)
     )
+
+def calculate_pair_lexical_similarity(sentence_1, sentence_2):
+    """
+    Calculate lexical similarity between two user-provided sentences
+    using TF-IDF and cosine similarity.
+    """
+
+    if not sentence_1.strip() or not sentence_2.strip():
+        raise ValueError("Both sentences must contain text.")
+
+    vectorizer = TfidfVectorizer()
+
+    tfidf_matrix = vectorizer.fit_transform([
+        sentence_1,
+        sentence_2
+    ])
+
+    score = cosine_similarity(
+        tfidf_matrix[0],
+        tfidf_matrix[1]
+    )[0][0]
+
+    return round(float(score), 4)
